@@ -83,7 +83,7 @@ build('about/',
 <li><strong>Fellow of the Chartered Institute of Marketing (FCIM).</strong></li>
 <li><strong>Chair of CIM North West.</strong></li>
 <li><strong>Practising Fractional CMO</strong>, so the programmes draw on current leadership work, not past experience alone.</li>
-<li><strong>Authorised SOSTAC® trainer</strong>, delivering the SOSTAC® Masterclasses with PR Smith, the framework&#x27;s creator.</li>
+<li><strong>Authorised SOSTAC® trainer</strong>, delivering the SOSTAC® Masterclasses. SOSTAC® was created by PR Smith; James delivers the sessions.</li>
 </ul>
 
 <h2>What Frances &amp; Kevin offers</h2>

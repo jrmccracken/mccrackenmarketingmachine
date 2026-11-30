@@ -77,6 +77,8 @@ check('One consistent menu', len(navs) == 1, '%d variants' % len(navs))
 check('Mobile menu script on every page with a menu', all('fk-nav-v29' in s for s in pages.values() if 'id="hamburger"' in s))
 cpd = [f for f, s in pages.items() if re.search(r'(?<!Is the )(?<!Is this )(GA4|Digital PR|LinkedIn Bootcamp|Business Owners)(?! course CPD accredited\?)[^.<?]{0,60}CPD[- ]accredited(?!\?)', s)]
 check('No CPD claims on non-Leadership courses', not cpd, str(cpd[:3]))
+prs = [f for f, s in pages.items() if re.search(r'(with PR Smith|co-deliver|PR Smith[^.<]{0,30}involved|delivered (by|with) PR Smith)', s, re.I)]
+check('No claims that PR Smith delivers SOSTAC sessions', not prs, str(prs[:3]))
 txt = open('robots.txt').read()
 check('robots.txt allows crawling', 'Disallow: /' not in txt and 'Sitemap:' in txt)
 
