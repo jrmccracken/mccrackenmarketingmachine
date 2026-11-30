@@ -67,7 +67,7 @@ PERSON = {"@context": "https://schema.org", "@type": "Person", "@id": JAMES_ID, 
           "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Fellow of the Chartered Institute of Marketing (FCIM)",
                              "credentialCategory": "Professional membership", "recognizedBy": {"@type": "Organization", "name": "Chartered Institute of Marketing"}}],
           "knowsAbout": ["Marketing leadership", "Marketing strategy", "SOSTAC planning", "Fractional CMO", "Marketing careers", "Commercial marketing", "AI in marketing"],
-          "sameAs": ["https://mccrackenmarketing.co.uk/"]}
+          "sameAs": ["https://mccrackenmarketing.co.uk/", "https://www.linkedin.com/in/james-mccracken-fcim-12a72b14/"]}
 build('about/',
   'About James McCracken FCIM | Frances & Kevin',
   'About Frances & Kevin and James McCracken FCIM',
@@ -78,7 +78,7 @@ build('about/',
 <p><strong>Frances &amp; Kevin provides practical, live marketing training for experienced marketers moving into leadership, and for business owners who want a clear marketing plan. Every programme is led by James McCracken FCIM, a practising Fractional CMO.</strong></p>
 
 <h2>James McCracken FCIM</h2>
-<p>James has more than 20 years of senior marketing leadership across education, property, SaaS and professional services. He moved from employed Marketing Director to fractional work and now works as a Fractional CMO through <a href="https://mccrackenmarketing.co.uk/">McCracken Marketing</a>, alongside his role as Programme Director at Frances &amp; Kevin.</p>
+<p>James has more than 20 years of senior marketing leadership across education, property, SaaS and professional services. He moved from employed Marketing Director to fractional work and now works as a Fractional CMO through <a href="https://mccrackenmarketing.co.uk/">McCracken Marketing</a>, alongside his role as Programme Director at Frances &amp; Kevin. You can <a href="https://www.linkedin.com/in/james-mccracken-fcim-12a72b14/" rel="noopener" target="_blank">connect with James on LinkedIn</a>.</p>
 <ul>
 <li><strong>Fellow of the Chartered Institute of Marketing (FCIM).</strong></li>
 <li><strong>Chair of CIM North West.</strong></li>
