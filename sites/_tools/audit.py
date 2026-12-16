@@ -79,7 +79,7 @@ check('Mobile menu script on every page with a menu', all('fk-nav-v29' in s for 
 GEN = {'blog/cpd-marketing-courses-uk/index.html', 'blog/best-cpd-marketing-courses-uk-2026/index.html',
        'blog/is-cpd-accreditation-worth-it-for-marketers/index.html', 'marketing-training-uk/index.html',
        'blog/how-to-build-a-cpd-record-as-a-marketer/index.html', 'blog/marketing-cpd-ideas-senior-marketers/index.html'}
-CLAIM = re.compile(r'cpd-badge|CPD Certification Service[^.<]{0,40}(certif|accredit)|14 CPD hours|(receive|get|earn|includ\w*|award\w*) (a |your )?CPD certificate|(Programme|programme|course|Course|Frances and Kevin|F&amp;K)[^.<"]{0,40}(is|are) (fully )?CPD[- ]accredited|CPD[- ]accredited (Marketing|Leadership|marketing director|programme|leadership programme|7-week|seven-week)', re.I)
+CLAIM = re.compile(r'cpd-badge|>\s*CPD[- ]?accredited\s*<|>CPD</div>|<strong>CPD accredited|CPD Certification Service[^.<]{0,40}(certif|accredit)|14 CPD hours|(receive|get|earn|includ\w*|award\w*) (a |your )?CPD certificate|(Programme|programme|course|Course|Frances and Kevin|F&amp;K)[^.<"]{0,40}(is|are) (fully )?CPD[- ]accredited|CPD[- ]accredited (Marketing|Leadership|marketing director|programme|leadership programme|7-week|seven-week)', re.I)
 cpd = [f for f, s in pages.items() if CLAIM.search(s) and not (f in GEN and not re.search(r'cpd-badge|14 CPD hours|Programme is (fully )?CPD', s))]
 check('No CPD accreditation claims (membership suspended)', not cpd, str(cpd[:4]))
 txt = open('robots.txt').read()
