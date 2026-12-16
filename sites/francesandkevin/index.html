@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap"></noscript>
-<link rel="preload" as="image" href="/assets/james.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/james-workshop-800.webp" imagesrcset="/assets/james-workshop-800.webp 800w, /assets/james-workshop-1600.webp 1600w" imagesizes="(max-width: 900px) 100vw, 520px" type="image/webp" fetchpriority="high">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":["EducationalOrganization","LocalBusiness"],"name":"Frances and Kevin","url":"https://francesandkevin.co.uk","telephone":"+447557096093","email":"james@francesandkevin.co.uk","address":{"@type":"PostalAddress","addressLocality":"Stockport","postalCode":"SK8 7PT","addressCountry":"GB"},"@id":"https://francesandkevin.co.uk/#organization","logo":{"@type":"ImageObject","url":"https://francesandkevin.co.uk/assets/fk-logo.jpg"},"sameAs":["https://www.linkedin.com/company/francesandkevin/","https://x.com/FrancesandKevin","https://www.instagram.com/franceskevinmarketing/"],"founder":{"@type":"Person","@id":"https://francesandkevin.co.uk/#james-mccracken","name":"James McCracken","honorificSuffix":"FCIM","url":"https://francesandkevin.co.uk/about/","sameAs":["https://www.linkedin.com/in/james-mccracken-fcim-12a72b14/","https://mccrackenmarketing.co.uk/"]},"knowsAbout":["Marketing leadership training","Marketing Director development","Marketing management training","SOSTAC marketing planning","marketing training","Employer-funded professional development"],"description":"Practical, live marketing training for experienced marketers moving into leadership, including the Marketing Leadership Programme, led by James McCracken FCIM."}</script>
 <script>
 var _rrof=window.onerror;
@@ -886,6 +886,20 @@ footer img[src*="cpd" i]{max-width:180px!important;width:auto!important;height:a
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://francesandkevin.co.uk/#website","name":"Frances and Kevin","alternateName":"Frances & Kevin","url":"https://francesandkevin.co.uk/","publisher":{"@id":"https://francesandkevin.co.uk/#organization"},"inLanguage":"en-GB"}</script>
 <link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="/assets/site.css">
+<style id="fk-hero-photo">
+.hero-photo{position:relative;margin:0;border-radius:20px;overflow:hidden;aspect-ratio:1/1;max-height:560px;width:100%;box-shadow:0 30px 80px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.08)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:74% 30%;display:block}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,10,31,.85) 0%,rgba(26,10,31,0) 42%);pointer-events:none}
+.hero-photo-cap{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(26,10,31,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 14px 14px 18px}
+.hero-photo-cap strong{display:block;color:#fff;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.hero-photo-cap span{display:block;color:rgba(255,255,255,.6);font-size:13px;margin-top:2px}
+.hero-photo-btn{flex-shrink:0;background:var(--mg);color:#fff;font-weight:600;font-size:14px;padding:11px 16px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.hero-photo-btn:hover{filter:brightness(1.1)}
+@media(min-width:901px){.hero-new .hero-grid{align-items:start!important}.hero-photo{margin-top:56px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr!important;gap:36px!important}.hero-photo{aspect-ratio:4/3;order:0}.hero-photo img{object-position:70% 35%}}
+@media(max-width:480px){.hero-photo-cap{flex-direction:column;align-items:stretch;left:10px;right:10px;bottom:10px}.hero-photo-btn{text-align:center}}
+</style>
 </head>
 <body><a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Urgency Banner -->
@@ -957,7 +971,7 @@ footer img[src*="cpd" i]{max-width:180px!important;width:auto!important;height:a
 <!-- ══ HERO ══ -->
 <section class="hero-new" id="main-content" tabindex="-1">
   <div class="container">
-    <div class="hero-grid" style="grid-template-columns:1fr 400px">
+    <div class="hero-grid" style="grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)">
       <div>
         <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(208,0,204,.12);border:1px solid rgba(208,0,204,.25);border-radius:100px;padding:6px 14px;font-size:12px;font-weight:700;color:var(--mg);letter-spacing:.5px;margin-bottom:20px">
           <span style="width:6px;height:6px;border-radius:50%;background:var(--mg);animation:pulse 2s infinite"></span>
@@ -975,30 +989,13 @@ footer img[src*="cpd" i]{max-width:180px!important;width:auto!important;height:a
           <div class="hero-stat"><div class="hero-stat-num">7</div><div class="hero-stat-label">Weekly live<br>sessions</div></div>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="hero-card-badge">
-          <svg viewBox="0 0 24 24" style="width:12px;height:12px;fill:var(--mg)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          Featured Programme
-        </div>
-        <h3>Marketing Leadership Programme</h3>
-        <p>The marketing director course for senior marketers ready to step into leadership. 7 weeks. Live online. Small cohort.</p>
-        <div class="hero-card-meta">
-          <div class="hero-card-meta-item"><div class="hero-card-meta-dot"></div>7 weeks, weekly live sessions</div>
-          <div class="hero-card-meta-item"><div class="hero-card-meta-dot"></div>Certificate of completion</div>
-          <div class="hero-card-meta-item"><div class="hero-card-meta-dot"></div>Maximum 10 learners</div>
-          <div class="hero-card-meta-item"><div class="hero-card-meta-dot"></div>Led by James McCracken FCIM</div>
-        </div>
-        <div style="display:flex;gap:12px;align-items:center">
-          <a href="/marketing-course-for-professionals/" class="btn btn-primary" style="flex:1;text-align:center">Enrol for &pound;799</a>
-        </div>
-        <div style="margin-top:12px;text-align:center">
-          <a href="/get-in-touch/" style="font-size:13px;color:rgba(255,255,255,.5);text-decoration:none">Ask James if it is right for you &rarr;</a>
-        </div>
-        <div class="hero-scarcity">
-          <div class="hero-scarcity-dot"></div>
-          Next cohort starts 21 January 2027
-        </div>
-      </div>
+      <figure class="hero-photo">
+        <img src="/assets/james-workshop-800.webp" srcset="/assets/james-workshop-800.webp 800w, /assets/james-workshop-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 520px" alt="James McCracken FCIM leading a live marketing leadership session with a small group" width="1600" height="900" fetchpriority="high" decoding="async">
+        <figcaption class="hero-photo-cap">
+          <div><strong>Marketing Leadership Programme</strong><span>Starts 21 January 2027 &middot; max 10 learners</span></div>
+          <a href="/marketing-course-for-professionals/" class="hero-photo-btn">Enrol &middot; &pound;799</a>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -1051,7 +1048,7 @@ footer img[src*="cpd" i]{max-width:180px!important;width:auto!important;height:a
       <p style="font-size:16px;color:var(--mid);line-height:1.8;margin-top:12px">Frances &amp; Kevin is primarily for marketers who have moved beyond pure delivery and now need to lead people, influence senior stakeholders and show the commercial value of marketing.</p>
     </div>
     <div class="who-grid" style="margin-top:40px">
-      <div class="who-card"><div class="who-icon"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:var(--mg)"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div><div><h3>Senior Marketing Managers</h3><p>You are taking on broader responsibility and want to make a credible step into Head of Marketing or Director-level work.</p></div></div>
+      <div class="who-card"><div class="who-icon"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:var(--mg)"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div><div><h3>Senior Marketing Managers</h3><p>You are taking on broader responsibility and want to make a credible step into Head of Marketing or Director-level work.</p></div></div>
       <div class="who-card"><div class="who-icon"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:var(--mg)"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg></div><div><h3>Aspiring Marketing Directors</h3><p>You want a structured way to strengthen strategy, commercial confidence, influence and leadership before your next move.</p></div></div>
       <div class="who-card"><div class="who-icon"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:var(--mg)"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg></div><div><h3>Heads of Marketing</h3><p>You already lead but want to operate with greater commercial authority and confidence with boards and senior leadership teams.</p></div></div>
     </div>

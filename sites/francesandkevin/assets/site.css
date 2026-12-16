@@ -1,0 +1,17 @@
+/* Site-wide component fixes. Loaded after type.css. */
+
+/* One sticky CTA on mobile: keep the dark programme bar, hide the extra magenta bar */
+@media(max-width:768px){body:has(.sticky-bar) #mobile-cta{display:none!important}}
+
+/* Key facts: compact two-column facts, no icons */
+.info-grid,.info-grid-css{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden}
+.info-card{background:transparent!important;border:0!important;border-radius:0!important;padding:18px 20px!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
+.info-card:nth-child(odd){border-right:1px solid rgba(255,255,255,.08)!important}
+.info-card:last-child:nth-child(odd){grid-column:1/-1;border-right:0!important}
+.info-icon{display:none}
+.info-title{font-family:var(--mono)!important;font-size:11px!important;font-weight:500!important;letter-spacing:.06em!important;color:rgba(255,255,255,.5)!important;margin-bottom:6px!important}
+.info-val{font-size:15px!important;color:#fff!important;font-weight:500;line-height:1.35}
+@media(max-width:380px){.info-card{padding:14px!important}.info-val{font-size:14px!important}}
+
+/* Homepage trust strip: show labels on mobile instead of bare icons */
+@media(max-width:640px){.trust-strip-inner{display:grid!important;grid-template-columns:1fr 1fr;gap:12px 16px!important}.trust-item{white-space:normal!important;align-items:flex-start!important;font-size:13px!important;line-height:1.35}.trust-item span{display:inline!important;font-size:13px!important}.trust-item svg{flex-shrink:0;margin-top:1px}}
