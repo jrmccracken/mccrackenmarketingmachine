@@ -39,7 +39,7 @@ build('blog/apprenticeship-levy-changes-marketing-leadership/',
 </ol>
 
 <h2>Where the Marketing Leadership Programme fits</h2>
-<p>The <a href="/marketing-course-for-professionals/">Marketing Leadership Programme</a> is not an apprenticeship and cannot be paid for from the levy. It is a seven-week, live online, CPD-accredited programme for Senior Marketing Managers and Heads of Marketing preparing for director-level roles, costing £799 per place. Most organisations fund it from their L&amp;D or professional development budget. Our <a href="/employer-funded-marketing-training/">employer funding page</a> covers learning outcomes, how to measure return and how to pay by invoice.</p>
+<p>The <a href="/marketing-course-for-professionals/">Marketing Leadership Programme</a> is not an apprenticeship and cannot be paid for from the levy. It is a seven-week, live online programme for Senior Marketing Managers and Heads of Marketing preparing for director-level roles, costing £799 per place. Most organisations fund it from their L&amp;D or professional development budget. Our <a href="/employer-funded-marketing-training/">employer funding page</a> covers learning outcomes, how to measure return and how to pay by invoice.</p>
 
 <h2>Sources</h2>
 <ul>
@@ -54,8 +54,8 @@ build('blog/apprenticeship-levy-changes-marketing-leadership/',
    ('Can the levy pay for the Marketing Leadership Programme?', 'No. The Marketing Leadership Programme is not an apprenticeship. Most employers fund it from their L&D or professional development budget, and it can be paid by invoice.'),
    ('How can employers fund leadership development for senior marketers now?', 'Most use L&D or CPD budgets for short programmes, check whether a levy-funded apprenticeship unit fits a specific skills gap, or run development in-house for several people at once.')],
   [('/employer-funded-marketing-training/', 'Employer-Funded Marketing Leadership Training'), ('/blog/how-to-get-employer-to-pay-for-marketing-course/', 'How to Get Your Employer to Pay for Your Marketing Course'), ('/blog/frances-and-kevin-vs-cim-which-marketing-course/', 'CIM Alternatives UK')],
-  cta('Developing a senior marketer?', 'The CPD-accredited Marketing Leadership Programme costs £799 per place and can be paid by invoice. Seven weeks, live online, starts 21 January 2027.', '/employer-funded-marketing-training/#employers', 'See the employer options'),
-  sidebar('Employer funding', '£799 per place, CPD accredited, pay by invoice. Outcomes and ROI for L&amp;D teams.', '/employer-funded-marketing-training/#employers', 'Employer information'))
+  cta('Developing a senior marketer?', 'The Marketing Leadership Programme costs £799 per place and can be paid by invoice. Seven weeks, live online, starts 21 January 2027.', '/employer-funded-marketing-training/#employers', 'See the employer options'),
+  sidebar('Employer funding', '£799 per place, pay by invoice. Outcomes and ROI for L&amp;D teams.', '/employer-funded-marketing-training/#employers', 'Employer information'))
 
 # ------------------------------------------------------------- About page
 PERSON = {"@context": "https://schema.org", "@type": "Person", "@id": JAMES_ID, "name": "James McCracken",
@@ -88,7 +88,7 @@ build('about/',
 
 <h2>What Frances &amp; Kevin offers</h2>
 <ul>
-<li><strong><a href="/marketing-course-for-professionals/">Marketing Leadership Programme</a></strong>: seven weeks, live online, maximum 10 learners, accredited by the CPD Certification Service.</li>
+<li><strong><a href="/marketing-course-for-professionals/">Marketing Leadership Programme</a></strong>: seven weeks, live online, maximum 10 learners.</li>
 <li><strong><a href="/sostac-masterclasses/">SOSTAC® Masterclasses</a></strong>: live marketing planning sessions, SOSTAC® accredited.</li>
 <li><strong><a href="/marketing-courses-uk/">Specialist courses</a></strong> in areas including GA4, Digital PR, LinkedIn and AI.</li>
 <li><strong><a href="/in-house-marketing-training-team-development/">In-house team training</a></strong> built around an organisation&#x27;s own priorities.</li>
@@ -105,5 +105,5 @@ build('about/',
 ''',
   [], [],
   cta('Thinking about the next step in your career?', 'Take the free five-minute Marketing Leadership Readiness Score, or look at the Leadership Programme starting 21 January 2027.', '/marketing-leadership-readiness-score/', 'Take the Readiness Score'),
-  sidebar('Marketing Leadership Programme', 'CPD accredited. Seven weeks live online, maximum 10 learners. Starts 21 January 2027.', '/marketing-course-for-professionals/', 'View the Programme'),
+  sidebar('Marketing Leadership Programme', 'Seven weeks live online, maximum 10 learners. Starts 21 January 2027.', '/marketing-course-for-professionals/', 'View the Programme'),
   schema_type='AboutPage', extra_schema=[PERSON], author=False)
